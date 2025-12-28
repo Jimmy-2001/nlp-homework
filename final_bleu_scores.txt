@@ -1,0 +1,8 @@
+Model Name                     | BLEU-4    
+---------------------------------------------
+RNN_Dot_Attention              | 0.45      
+RNN_General_Attention          | 0.38      
+RNN_Additive_Attention         | 0.71      
+Transformer_Baseline           | 0.00      
+Transformer_RMSNorm            | 0.36      
+Transformer_RelativePE         | 0.77      
